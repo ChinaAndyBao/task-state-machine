@@ -1,0 +1,19 @@
+{
+  "task_name": "task-state-machine v0.03 升级",
+  "type": "修改型",
+  "current_phase": "4_方案设计",
+  "current_step": 1,
+  "todo_list": [
+    "分析 v0.02 不足和会话记录中的反复嘱咐",
+    "设计 v0.03 方案（三阶段解耦+统一三文件+强制门禁+分析清单）",
+    "用户确认方案",
+    "编写 v0.03 SKILL.md",
+    "归档 v0.02 到 versions/",
+    "git commit + tag v0.03",
+    "更新 README.md",
+    "更新 memory 文件",
+    "自检归档"
+  ],
+  "blocked": false,
+  "context_summary": "从用户上百条会话记录中归纳核心问题：三阶段不协调、执行太轻、反复嘱咐同样要求。v0.03 统一三文件+强制门禁+分析清单写入正文。"
+}
