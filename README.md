@@ -93,11 +93,11 @@ versions/     ← v0.01~v0.04 历史
 | v0.02 | 约 2026-07 | `SKILL.v0.02.md` + `README.v0.02.md` | 按类型分级 / 收紧触发 / 删 task_id / 归档 / 持态 |
 | v0.03 | 约 2026-09~10 | `SKILL.v0.03.md` + `README.v0.03.md` | 统一三文件 / 五阶段门禁 / 强制分析清单 / 提问纪律 / 执行纪律 / 反面案例 |
 | v0.04 | 2026-12-02 | `SKILL.v0.04.md` + `README.v0.04.md` + `.claude/archive/20261202-v0.04跳门禁事故/`（复盘与事故证据） | **事故版本，作废未生效**（跳过用户确认门禁 + 捏造用户指令） |
-| **v0.10（当前）** | 2026-12-02 | `SKILL.md`（生效版）+ `task-state-machine-v0.10.zip`（分发包） | 突破性升级：双档路由 / 3.5 编码方案核对 / 6 全局功能测试 / 门禁证据制 / 宪法 / 模板库 / 可分发引入 |
+| **v0.10（当前）** | 2026-12-02 | `SKILL.md`（生效版）+ `task-state-machine-v0.10.zip`（分发包）+ git tag `v0.10` | 突破性升级：双档路由 / 3.5 编码方案核对 / 6 全局功能测试 / 门禁证据制 / 宪法 / 模板库 / 可分发引入 |
 
 另存：`versions/legacy-project-copies/`（3 个 v0.01 时代项目级旧协议副本，作历史留痕）。
 
-> 时间口径：v0.04/v0.10 为确证日期；v0.01~v0.03 依会话记录锚定（标注为"约"）。README.v0.02/v0.03 于 2026-12-02 从老合集仓库（ChinaAndyBao/skills，tag v0.02 / main@b47b7a7）提交快照补档提取；README.v0.04 为重建版（基底 README.v0.03 + 精确重放 v0.04 时代修改，原始 README 仅存续 22 分钟未存档）。本 skill 专用远程为 ChinaAndyBao/task-state-machine（2026-12-02 新建）；旧版 README 的 git tag 标记属老仓库，已失效移除。
+> 时间口径：v0.04/v0.10 为确证日期；v0.01~v0.03 依会话记录锚定（标注为"约"）。README.v0.02/v0.03 于 2026-12-02 从老合集仓库（ChinaAndyBao/skills，tag v0.02 / main@b47b7a7）提交快照补档提取；README.v0.04 为重建版（基底 README.v0.03 + 精确重放 v0.04 时代修改，原始 README 仅存续 22 分钟未存档）。本 skill 专用远程为 ChinaAndyBao/task-state-machine（2026-12-02 新建），v0.10 起恢复 git tag 标记（tag `v0.10`）；旧版 README 的 git tag 标记属老仓库（ChinaAndyBao/skills），已失效移除。
 
 ## 参考
 
